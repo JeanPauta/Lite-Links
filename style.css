@@ -1,0 +1,168 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+body {
+  font-family: 'Poppins', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  min-height: 100vh;
+  overflow-x: hidden;
+
+  background-color: #0b1d2b;
+
+  background-image: url(./img/fon.jpeg);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+.content {
+  background: rgba(6, 38, 78, 0.3);
+  -webkit-backdrop-filter: blur(5px);
+  backdrop-filter: blur(5px);
+
+  position: relative;
+  height: 85vh;
+  padding: 5vh;
+  margin: 4vw 33vw; 
+  box-shadow: 10px 10px 50px rgba(2, 9, 25, 0.6), inset 4px 4px 24px rgba(255, 255, 255, 0.242);
+  border-radius: 7vh;
+  border-top: 1px solid rgba(255, 255, 255, 0.5);
+  border-left: 1px solid rgba(255, 255, 255, 0.5);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.logo {
+  width: 17vh;
+  height: 17vh;
+  border-radius: 50%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  background-color: rgba(0, 0, 0, 0.3);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  border-top: 1px solid rgba(255, 255, 255, 0.5);
+  border-left: 1px solid rgba(255, 255, 255, 0.5);
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.17);
+  transition: 2s;
+}
+
+.logo:hover {
+  border-radius: 20%;
+}
+
+.logo img {
+  width: 80%;
+  height: 80%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.text {
+  margin-top: 20px;
+  font-size: 1.1rem;
+  color: #fff;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(8vh, 2vw, 12vh);
+  margin-top: 50px;
+}
+
+.links a {
+  text-decoration: none;
+  color: #fff;
+  font-size: clamp(1rem, 1.2vw, 2rem);
+  padding: 2vh 6.2vh;
+  border-radius: 30px;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-top: 1px solid rgba(255, 255, 255, 0.5);
+  border-left: 1px solid rgba(255, 255, 255, 0.5);
+  box-shadow: 4px 4px 20px rgba(2, 9, 25, 0.6), inset 4px 4px 24px rgba(255, 255, 255, 0.242);
+}
+
+.links a i {
+  margin-right: 15px;
+}
+
+.fb a {
+  background-color: rgba(28, 74, 173, 0.4);
+  transition: 0.3s ease;
+}
+
+.fb a:hover {
+  background-color: rgba(14, 69, 187, 0.7);
+}
+
+.ig a {
+  background-image: linear-gradient(20deg, rgba(255, 0, 242, 0.3), rgba(255, 0, 0, 0.3), rgba(255, 255, 0, 0.3));
+  transition: 0.3s ease;
+}
+
+.ig a:hover {
+  background-image: linear-gradient(20deg, rgba(255, 0, 242, 0.5), rgba(255, 0, 0, 0.5), rgba(255, 255, 0, 0.5));
+}
+
+.tt a {
+  background-image: linear-gradient(20deg, rgba(0, 0, 255, 0.3), rgba(255, 0, 0, 0.3));
+  transition: 0.3s ease;
+}
+
+.tt a:hover {
+  background-image: linear-gradient(20deg, rgba(0, 0, 255, 0.5), rgba(255, 0, 0, 0.5));
+}
+
+.web a {
+  background-color: rgba(22, 130, 169, 0.3);
+  transition: 0.3s ease;
+}
+
+.web a:hover {
+  background-color: rgba(14, 141, 188, 0.5);
+}
+
+.wap a {
+  background-color: rgba(37, 211, 102, 0.25);
+  transition: 0.3s ease;
+}
+
+.wap a:hover {
+  background-color: rgba(37, 211, 101, 0.45);
+}
+
+@media (max-width: 968px) {
+  .content {
+    margin: 7vw 7vw; 
+  }
+
+  .links {
+  gap: 50px;
+  }
+  
+  .links a {
+  font-size: 1.3rem;
+  padding: 15px 50px;
+  }
+  
+  .fb a {
+  background-color: rgba(28, 74, 173, 0.6);
+  transition: 0.3s ease;
+}
+}
